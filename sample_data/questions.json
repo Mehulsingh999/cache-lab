@@ -1,0 +1,42 @@
+[
+  {
+    "q": "Under the standard policy, how many days does a customer have to return an unopened Dairy item with a receipt?",
+    "answer": 45
+  },
+  {
+    "q": "What percent markdown applies to Bakery items near their sell-by date (the first markdown)?",
+    "answer": 30
+  },
+  {
+    "q": "How many emergency orders per month can a store place for Frozen?",
+    "answer": 1
+  },
+  {
+    "q": "Every how many minutes are Pet aisles walked during open hours?",
+    "answer": 30
+  },
+  {
+    "q": "Above what dollar amount does a Household return need a shift lead's approval?",
+    "answer": 100
+  },
+  {
+    "q": "What count difference percent triggers a Snacks recount?",
+    "answer": 5
+  },
+  {
+    "q": "How many days of cover is the reorder point for fast-moving Beverages?",
+    "answer": 7
+  },
+  {
+    "q": "Within how many hours must a Produce shortage be reported to the vendor?",
+    "answer": 12
+  },
+  {
+    "q": "How high, in feet, can pallets be stacked in the Seasonal backroom?",
+    "answer": 6
+  },
+  {
+    "q": "How many days does a Riverside customer have to return an unopened Electronics item with a receipt?",
+    "answer": 37
+  }
+]
